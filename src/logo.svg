@@ -1,12 +1,35 @@
 <svg
-    width="138"
-    height="138"
-    viewBox="0 0 138 138"
+    width="164"
+    height="164"
+    viewBox="0 0 164 164"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
 >
-    <path
-        d="M69 0c38.108 0 69 30.8924 69 69 0 38.108-30.892 69-69 69-38.1076 0-69-30.892-69-69C0 30.8924 30.8924 0 69 0ZM86.7666 102.593H67.2334V90.1895H54.5V115.5h45v-65H86.7666v52.093ZM37.5 21.5v64h45V72.7793H50.2334V21.5H37.5Z"
-        fill="currentColor"
+<rect width="164" height="164" rx="14" fill="white" />
+<path
+        d="M51 51V105H80"
+        stroke="black"
+        stroke-width="16"
+        stroke-linejoin="bevel"
+    />
+<path
+        d="M91 90.3559V105H113V51"
+        stroke="black"
+        stroke-width="16"
+        stroke-linejoin="bevel"
+    />
+<path
+        d="M46.8622 32H25V131.548H46.8622"
+        stroke="#CCCCCC"
+        stroke-width="16"
+        stroke-linecap="square"
+        stroke-linejoin="bevel"
+    />
+<path
+        d="M117.914 131.548H139.777L139.777 32H117.914"
+        stroke="#CCCCCC"
+        stroke-width="16"
+        stroke-linecap="square"
+        stroke-linejoin="bevel"
     />
 </svg>
